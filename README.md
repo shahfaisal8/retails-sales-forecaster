@@ -16,7 +16,7 @@ I built it for the TCS iON Industry Project 45 (Cloud Retail Sales Forecaster).
 | What | Link |
 |---|---|
 | Live app | http://13.238.69.97:8501/ (open until the project evaluation; plain HTTP, no login) |
-| Demo video | TODO: add the video link here |
+| Demo video | https://drive.google.com/file/d/1Oqg0BjbJU2X0Fj8Hu5Mfho2E4RscOnp5/view?usp=drive_link |
 | Project report | Submitted on the TCS iON portal |
 
 ## What the project does
